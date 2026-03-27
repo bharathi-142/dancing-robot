@@ -1,0 +1,138 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #222;
+}
+
+.robot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: bounce 0.6s infinite alternate;
+}
+
+.head {
+  width: 120px;
+  height: 120px;
+  background: #fff500;
+  border-radius: 20px;
+  position: relative;
+  animation: headMove 1s infinite alternate;
+}
+
+@keyframes headMove {
+  from { transform: rotate(-10deg); }
+  to { transform: rotate(10deg); }
+}
+
+.eye {
+  width: 25px;
+  height: 25px;
+  background: #ffffff;
+  border-radius: 5px;
+  position: absolute;
+  top: 40px;
+  box-shadow: 0 0 10px #579697;
+  animation: blink 3s infinite;
+}
+
+.left-eye { left: 25px; }
+.right-eye { right: 25px; }
+
+@keyframes blink {
+  0%, 90%, 100% { height: 25px; }
+  95% { height: 5px; }
+}
+
+.nose {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 20px solid #680d22;
+  position: absolute;
+  top: 65px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.mouth {
+  width: 50px;
+  height: 25px;
+  border-bottom: 4px solid #ff0000;
+  border-radius: 0 0 50px 50px;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.ear {
+  width: 20px;
+  height: 40px;
+  background: #dd9200;
+  position: absolute;
+  top: 30px;
+  border-radius: 10px;
+}
+
+.left-ear { left: -25px; }
+.right-ear { right: -25px; }
+
+.body {
+  width: 80px;
+  height: 120px;
+  background: #f8ed00;
+  margin-top: -10px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.shirt {
+  width: 80px;
+  height: 60px;
+  background: linear-gradient(to bottom, #ff6b6b, #c0392b);
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 10px 10px 20px 20px;
+}
+
+.arm {
+  width: 20px;
+  height: 80px;
+  background: #dd9200;
+  position: absolute;
+  top: 10px;
+  border-radius: 10px;
+  transform-origin: top;
+}
+
+.left-arm { left: -40px; }
+.right-arm { right: -40px; }
+
+.legs {
+  display: flex;
+  width: 100px;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.leg {
+  width: 20px;
+  height: 80px;
+  background: #dd9200;
+  border-radius: 10px;
+  transform-origin: top;
+}
+
+.leg {
+  background: #dd9200;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-20px); }
+}
